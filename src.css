@@ -7,7 +7,7 @@
 
 @layer base {
   :root {
-    @apply font-sans bg-neutral-800 text-white;
+    @apply font-sans bg-green-900 text-green-50;
   }
 
   button:not(:disabled),
