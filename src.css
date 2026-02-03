@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Figtree", sans-serif;
+  --font-cursive: "Single Day", cursive;
+}
+
+@layer base {
+  :root {
+    @apply font-sans bg-neutral-800 text-white;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  a {
+    @apply hover:underline decoration-current;
+  }
+}
